@@ -19,3 +19,6 @@ debug.keystore
 my-upload-key.jks
 *.jks
 .android-preview/
+
+# IDE files
+.idea/
