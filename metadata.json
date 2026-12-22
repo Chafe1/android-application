@@ -1,0 +1,6 @@
+{
+  "name": "AMS Attendance",
+  "description": "University Attendance Management System with QR check-in, location validation, analytics, and dedicated Student, Lecturer, and Administrator dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
