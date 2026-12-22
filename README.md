@@ -1,3 +1,4 @@
+
 # Attendance Management System (AMS) — Android Application
 
 **Secure Attendance. Accurate Records. Smarter Management.**
@@ -50,3 +51,5 @@ Quick-fill buttons are also provided on the Login screen.
 ## Architectural Note on Dependency Injection
 
 This project uses explicit **Constructor Injection** via `AppContainer` (`MockAppContainer`) rather than Hilt Gradle plugins to maintain full compatibility with AGP 9.1.1 / Kotlin 2.4.21 while keeping mock vs. remote swapping trivial (`RemoteAppContainer` can replace `MockAppContainer` inside `AMSApplication.kt`).
+=======
+# android-application
