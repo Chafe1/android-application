@@ -143,8 +143,8 @@ object SmartAttendDateParser {
  */
 object SmartAttendNetworkClient {
 
-    const val DEFAULT_EMULATOR_BASE_URL = "http://192.168.137.1:3000/api/v1/"
-    const val DEFAULT_USB_DEVICE_BASE_URL = "http://192.168.137.1:3000/api/v1/"
+    const val DEFAULT_EMULATOR_BASE_URL = "https://android-application-backend.onrender.com/api/v1/"
+    const val DEFAULT_USB_DEVICE_BASE_URL = "https://android-application-backend.onrender.com/api/v1/"
 
     /**
      * Automatically selects the right local dev URL:
